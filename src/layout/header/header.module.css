@@ -1,0 +1,37 @@
+header {
+  width: 100%;
+  margin-top: 5px;
+  background-color: white;
+  border: 1px solid #F0F0F0;
+  border-radius: 10px 10px 0 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.navlink {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.navlink:hover {
+  background-color: var(--color-accent);
+  border-color: #999;
+}
+
+.active {
+  background: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+  text-decoration: underline;
+}

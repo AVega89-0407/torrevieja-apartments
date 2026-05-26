@@ -1,0 +1,17 @@
+:root {
+  /* Färger från din prototyp */
+  --color-bg-page: #E5E1D8;
+  --color-bg-button: #CCC8BC;
+  --color-accent: #D9B38C;
+  --color-footer: #5A5654;
+  --color-text-main: #4A4A4A;
+  --color-text-muted: #999999;
+  
+  /* Typsnitt */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Spacing & Borders */
+  --container-max-width: 1152px; 
+  --border-light: 1px solid #F0F0F0;
+}

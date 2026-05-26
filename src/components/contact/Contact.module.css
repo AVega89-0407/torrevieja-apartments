@@ -1,0 +1,51 @@
+.contact {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 24px;
+  padding: 48px;
+  background-color: #2C2825 ;
+  margin-top: 20px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.title {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  color: var(--color-accent);
+}
+
+.subtitle {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 16px;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+}
+
+.infoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  a {
+    color: var(--color-text-main);
+    text-decoration: none;
+    transition: color 0.3s;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+}
